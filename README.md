@@ -1,7 +1,7 @@
 # picture-skill · AI 图像生成 / 编辑 Skill
 
 > 基于 OpenAI 兼容协议的 gpt-image-2 模型，覆盖办公所有常见场景。
-> **所见即可得** —— prompt 写得越细，模型越出彩。本 skill 自带 10 张精选样图（[`samples/`](./samples)）和 60+ 实战 prompt 模板（[`examples/`](./examples)）。
+> **抗 AI 痕迹的"手作感"打法** —— prompt 里加 `hand-painted` / `paper craft` / `Memphis palette` / `marker line art` 等关键词，把"塑料感"压下去。本 skill 自带 10 张精选样图（[`samples/`](./samples)）和 75 个实战 prompt 模板（[`examples/`](./examples)），全部按这套思路写。
 
 ![](./samples/01-skill-intro-poster.png)
 *↑ picture-skill 一图看懂：AI 生图 / 改图 / 迭代，全流程。完整 10 张样图见 `samples/`*
@@ -40,7 +40,7 @@ AI_MODEL=gpt-image-2
 
 ```bash
 ./bin/gpt-image generate \
-  --prompt "Epic cinematic corporate keynote cover, deep midnight blue gradient, volumetric light, Blade Runner 2049 cinematography, 8K" \
+  --prompt "Hand-drawn 2D flat illustration of a futuristic neural network, bold ink line art on cream cold-press paper texture, Memphis-style geometric accents in teal, coral, and mustard yellow, slightly imperfect hand-drawn lines, 8K, no text, no letters" \
   --preset ppt_cover_169 --quality hd
 ```
 
@@ -50,21 +50,21 @@ AI_MODEL=gpt-image-2
 
 ## 样图展示（`samples/`）
 
-9 张精选样图 + 1 张宣传海报（01 号位）覆盖 PPT / 头像 / 海报 / 短视频 / 电商 / Logo / 贴纸。每张图都对应 [`examples/`](./examples) 里的一个 prompt，可直接复用修改。
+10 张精选样图全部走"抗 AI 手作感"路线：水彩 / 纸艺 / 手绘马克笔 / 孟菲斯配色。每张图都对应 [`examples/`](./examples) 里的一个 prompt，可直接复用修改。
 
-| 商务男性头像 | 公益环保海报 | 抖音竖屏封面 |
+| 商务男性头像（编辑插画） | 公益环保海报（复古水彩） | 抖音竖屏封面（手绘赛博朋克） |
 |:---:|:---:|:---:|
-| ![](./samples/05-avatar-business-man.png) | ![](./samples/06-poster-environmental.png) | ![](./samples/07-social-douyin-cover.jpg) |
-| 食品电商特写 | 科技初创 Logo | 萌系表情贴纸 |
-| ![](./samples/08-ecommerce-chocolate-truffle.png) | ![](./samples/09-logo-tech-startup.png) | ![](./samples/10-sticker-kawaii-cat.png) |
-| PPT 章节分隔 | PPT 科技封面 | 3D 渲染封面 |
-| ![](./samples/04-ppt-slide-section-divider.png) | ![](./samples/02-ppt-cover-tech-cyan.png) | ![](./samples/03-ppt-cover-3d-glass.png) |
+| ![](./samples/05-avatar-editorial-illustration.png) | ![](./samples/06-poster-environmental-watercolor.png) | ![](./samples/07-social-douyin-cover.jpg) |
+| **食品电商特写** | **科技初创 Logo（剪纸工艺）** | **萌系柴犬贴纸（手绘马克笔）** |
+| ![](./samples/08-ecommerce-chocolate-truffle.png) | ![](./samples/09-logo-tech-paper-craft.png) | ![](./samples/10-sticker-kawaii-shiba.png) |
+| **PPT 章节分隔（单笔水墨）** | **PPT 封面（手绘神经网络）** | **PPT 封面（折纸球）** |
+| ![](./samples/04-ppt-slide-watercolor-divider.png) | ![](./samples/02-ppt-cover-neural-network.png) | ![](./samples/03-ppt-cover-paper-craft.png) |
 
-> 完整列表 + 耗时 + token 消耗：`samples/README.md`
+> 完整列表 + 抗 AI 关键词工具箱 + token 消耗：`samples/README.md`
 
 ## Prompt 模板（`examples/`）
 
-9 个场景文件，60+ 实战 prompt，每条都按"主体 / 风格 / 构图 / 光线 / 色彩 / 留白 / 负面提示"五要素写好：
+9 个场景文件，75 个实战 prompt，每条都按"主体 / 风格 / 构图 / 光线 / 色彩 / 留白 / 负面提示 + 抗 AI 手作感关键词"写好：
 
 - [`examples/ppt_cover.md`](./examples/ppt_cover.md) — PPT 封面（8 风格）
 - [`examples/ppt_slide.md`](./examples/ppt_slide.md) — PPT 内页（7 模板）

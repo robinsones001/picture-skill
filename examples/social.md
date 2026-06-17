@@ -63,7 +63,7 @@ gpt-image generate \
 
 ```bash
 gpt-image generate \
-  --prompt "Vertical viral cover image, extreme close-up of a young woman with bold avant-garde makeup, one side natural skin the other side with neon cybernetic patterns, direct piercing gaze at camera, vibrant cyberpunk Tokyo street bokeh behind her, dramatic dual-temperature lighting (warm vs cool split), high-contrast editorial fashion photography inspired by Tim Walker, 8K, 9:16, face in upper third with dark space below for title, no text, no letters" \
+  --prompt "Vertical illustrated viral cover, hand-drawn portrait of a young woman with bold avant-garde makeup split between natural skin and neon cybernetic patterns, bold confident ink line art with flat color fills in cyan, coral, and mustard yellow, Tokyo street silhouettes in the background drawn in loose expressive strokes, hand-painted gradient sky in dusty rose and electric blue, slight paper texture and ink bleeds giving authentic craft feel, 8K, 9:16, no text, no letters" \
   --preset mobile_916 \
   --format jpg
 ```

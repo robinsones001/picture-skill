@@ -77,7 +77,7 @@ gpt-image generate \
 
 ```bash
 gpt-image generate \
-  --prompt "Epic environmental awareness poster, vertical, a single ancient gnarled tree standing on a windswept cliff edge against a vast stormy sky with shafts of golden hour light breaking through dark clouds, scale of nature emphasized by tiny silhouette of a person at the base of the tree, drone shot perspective, cinematic color grading inspired by Emmanuel Lubezki (The Revenant cinematography), 8K photorealistic, no text, no letters" \
+  --prompt "Vertical illustrated environmental awareness poster, hand-drawn ink line art of a tiny gnarled tree on a windswept cliff, soft watercolor washes of dawn pink, gold, and storm grey in the sky, hand-painted clouds with visible brush strokes, a tiny silhouette of a person at the base of the tree for scale, deckled paper edges giving a vintage broadside poster feel, slight paper grain throughout, 8K, no text, no letters" \
   --preset poster_a3 \
   --format png \
   --quality hd

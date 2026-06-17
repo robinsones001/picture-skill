@@ -26,7 +26,7 @@ gpt-image generate \
 
 ```bash
 gpt-image generate \
-  --prompt "Futuristic AI keynote cover, deep space black background transitioning to electric teal, a holographic neural network visualization with thousands of glowing luminescent nodes connected by delicate pathways, particles dissolving from a central pulsing core, chromatic aberration on edges, ray-traced reflections, 8K, Unreal Engine 5 quality, inspired by Mass Effect UI design, no text, no letters, no characters" \
+  --prompt "Hand-drawn 2D flat illustration of a futuristic neural network, bold ink line art on cream cold-press paper texture, Memphis-style geometric accents in teal, coral, and mustard yellow, slightly imperfect hand-drawn lines giving a craft-made feel, holographic nodes drawn as little glowing dots connected by hand-sketched pathways, abstract digital particles scattered like ink splatters, 8K, no text, no letters, no characters" \
   --preset ppt_cover_169 \
   --quality hd
 ```
@@ -85,7 +85,7 @@ gpt-image generate \
 
 ```bash
 gpt-image generate \
-  --prompt "Hyperreal 3D rendered keynote cover, a single perfect golden glass orb floating in a vast dark void, refracting complex caustic patterns of warm amber light across the obsidian floor, micro-dust particles dancing in the refracted light beams, dramatic chiaroscuro lighting inspired by Caravaggio, octane render, 8K, photorealistic materials with subsurface scattering, central composition with massive negative space, no text, no letters, no characters" \
+  --prompt "Paper craft 3D scene of a single golden origami sphere floating in a deep teal paper-cut void, dramatic side lighting casting layered paper shadows on a hand-cut paper backdrop, visible torn paper edges and fibers on the sphere, hand-glued texture giving a real-world craft feel, Memphis-style geometric confetti scattered around, slight paper grain throughout, 8K, no text, no letters, no characters" \
   --preset ppt_cover_169 \
   --quality hd
 ```

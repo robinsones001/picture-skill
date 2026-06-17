@@ -12,7 +12,7 @@
 
 ```bash
 gpt-image generate \
-  --prompt "Adorable Pixar-quality 3D rendered sticker character, a fluffy baby Shiba Inu puppy with huge sparkling anime-style eyes and a tiny smile, soft cinematic studio lighting with rim light, fluffy fur detail with subsurface scattering, soft cel-shading aesthetic, isolated on pure transparent background, 8K, kawaii but with Pixar's signature polish and emotional depth, no text, no letters" \
+  --prompt "Hand-drawn kawaii sticker character, a baby Shiba Inu puppy with huge sparkling eyes and a tiny smile, drawn in bold confident marker line art with soft watercolor fills in cream, coral, and warm brown, visible brush strokes and slight color bleeds giving authentic hand-painted feel, isolated on pure transparent background, 8K, kawaii with handmade craft personality, no text, no letters" \
   --preset sticker_circle \
   --background transparent \
   --format png

@@ -12,7 +12,7 @@
 
 ```bash
 gpt-image generate \
-  --prompt "Cinematic executive portrait of a confident 38-year-old East Asian man in a tailored charcoal suit, Rembrandt lighting with a 3:1 key-to-fill ratio, sharp catchlights in the eyes, hair light separating him from the dark moody background, Hasselblad X2D 100C, 85mm f/1.4 lens, shallow depth of field, subtle skin retouching preserving pores, warm desaturated color grading, magazine cover quality, 8K RAW, no text, no letters" \
+  --prompt "Editorial fashion illustration portrait of a confident 38-year-old East Asian man, drawn in bold confident ink line art with soft watercolor washes, charcoal grey and muted teal palette with a single coral accent, sharp gaze toward camera, magazine cover composition, visible paper texture and slight ink bleed on edges giving an authentic hand-made feel, hand-painted background wash in dusty teal, 8K, no text, no letters" \
   --preset avatar_2k \
   --quality hd
 ```

@@ -38,7 +38,7 @@ gpt-image generate \
 
 ```bash
 gpt-image generate \
-  --prompt "Hyperreal luxury food photography, a single artisan chocolate truffle hand-dusted with 24K gold flakes and a hint of rare saffron, sitting on a slab of black marble, dramatic chiaroscuro side lighting revealing every micro-texture, golden bokeh of distant fairy lights in the dark background, ultra-macro lens, 8K, food photography in the style of a James Beard award-winning photographer, vertical 3:4, no text, no plate" \
+  --prompt "Playful luxury food photography, a single artisan chocolate truffle rolling on a hand-painted paper-textured surface, dusted with 24K gold flakes and a hint of rare saffron, dramatic warm side lighting revealing truffle micro-texture, dark moody background painted in loose visible brush strokes of indigo and burnt umber, slight analog film grain, hand-styled prop arrangement, 8K, vertical 3:4, no text, no plate" \
   --preset mobile_34 \
   --quality hd
 ```

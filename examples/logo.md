@@ -26,7 +26,7 @@ gpt-image generate \
 
 ```bash
 gpt-image generate \
-  --prompt "Masterpiece tech startup emblem, a single geometric mark inspired by the principles of Bauhaus and Swiss International Style, perfectly proportioned in the golden ratio, deep midnight navy with a single electric cyan accent dot, ultra-clean vector-style geometry with subtle gradient depth, designed to be timeless and iconic like a Pentagram identity, perfectly centered on transparent background, 8K clean render, no text, no letters, no characters" \
+  --prompt "Hand-cut paper craft logo mark for a tech startup, layered geometric shapes in deep midnight navy and electric cyan with visible hand-torn paper edges giving an organic craft feel, slight shadows between the paper layers showing depth, golden ratio proportions, perfectly centered on transparent background, 8K clean render with subtle paper fiber texture, no text, no letters, no characters" \
   --preset logo_square \
   --background transparent \
   --format png

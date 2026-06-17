@@ -12,7 +12,7 @@
 
 ```bash
 gpt-image generate \
-  --prompt "Minimalist architectural section divider, a vast brutalist concrete wall in soft slate blue tones with a single dramatic vertical shaft of golden light piercing through, monumental Tadao Ando inspired composition, deep shadows, museum-quality negative space on the left for a large title, 8K, Hasselblad medium format photography aesthetic, no text, no letters, no numbers, no characters" \
+  --prompt "Minimalist hand-painted watercolor section divider, a single thick brush stroke of slate blue bleeding vertically down on cold-press watercolor paper, soft natural pigment pooling at the bottom, visible paper fiber texture throughout, generous negative space on the left for a large title, 8K, no text, no letters, no numbers, no characters" \
   --preset ppt_slide_169 \
   --format png
 ```
