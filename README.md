@@ -3,8 +3,8 @@
 > 基于 OpenAI 兼容协议的 gpt-image-2 模型，覆盖办公所有常见场景。
 > **所见即可得** —— prompt 写得越细，模型越出彩。本 skill 自带 10 张精选样图（[`samples/`](./samples)）和 60+ 实战 prompt 模板（[`examples/`](./examples)）。
 
-![](./samples/01-ppt-cover-business-navy.png)
-*↑ 用本 skill 实际生成的样图之一。完整 10 张见 `samples/`*
+![](./samples/01-skill-intro-poster.png)
+*↑ picture-skill 一图看懂：AI 生图 / 改图 / 迭代，全流程。完整 10 张样图见 `samples/`*
 
 ## 一句话能力
 
@@ -50,15 +50,15 @@ AI_MODEL=gpt-image-2
 
 ## 样图展示（`samples/`）
 
-10 张精选样图覆盖 PPT / 头像 / 海报 / 短视频 / 电商 / Logo / 贴纸。每张图都对应 [`examples/`](./examples) 里的一个 prompt，可直接复用修改。
+9 张精选样图 + 1 张宣传海报（01 号位）覆盖 PPT / 头像 / 海报 / 短视频 / 电商 / Logo / 贴纸。每张图都对应 [`examples/`](./examples) 里的一个 prompt，可直接复用修改。
 
-| PPT 商务封面 | PPT 科技封面 | 3D 渲染封面 |
-|:---:|:---:|:---:|
-| ![](./samples/01-ppt-cover-business-navy.png) | ![](./samples/02-ppt-cover-tech-cyan.png) | ![](./samples/03-ppt-cover-3d-glass.png) |
 | 商务男性头像 | 公益环保海报 | 抖音竖屏封面 |
+|:---:|:---:|:---:|
 | ![](./samples/05-avatar-business-man.png) | ![](./samples/06-poster-environmental.png) | ![](./samples/07-social-douyin-cover.jpg) |
 | 食品电商特写 | 科技初创 Logo | 萌系表情贴纸 |
 | ![](./samples/08-ecommerce-chocolate-truffle.png) | ![](./samples/09-logo-tech-startup.png) | ![](./samples/10-sticker-kawaii-cat.png) |
+| PPT 章节分隔 | PPT 科技封面 | 3D 渲染封面 |
+| ![](./samples/04-ppt-slide-section-divider.png) | ![](./samples/02-ppt-cover-tech-cyan.png) | ![](./samples/03-ppt-cover-3d-glass.png) |
 
 > 完整列表 + 耗时 + token 消耗：`samples/README.md`
 

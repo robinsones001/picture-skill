@@ -1,13 +1,23 @@
 # Samples · 10 张精选样图
 
-> 用 skill 实际跑出来的 10 张示例图，覆盖主要办公场景。
+> **01** 是 skill 宣传海报（机器人 mascot + 手绘质感，定 README 头图），**02-10** 是 9 个办公场景的实际样图。
 > 每张图都对应 `examples/` 里的一个 prompt 模板，可以直接 copy-paste 修改。
+
+## 01 · skill 宣传海报（mascot）
+
+```bash
+gpt-image generate \
+  --prompt "Isometric 3D illustration of a friendly retro robot mascot with a single cyclops eye and rounded body, wearing a beret and a striped scarf, sitting cross-legged on a stack of giant colored pencils, painting a vibrant landscape on a floating canvas screen with a paintbrush, small polaroid-style cards with tiny generated landscape thumbnails floating around, Memphis design color palette of teal, coral, mustard yellow and cream, hand-painted texture with visible brush strokes, slight paper grain throughout, 8K, illustration, no text, no letters, no characters, no words" \
+  --preset ppt_cover_169 --quality hd --format png
+```
+
+**反 AI 痕迹的几个关键词**：`hand-painted texture with visible brush strokes` / `slight paper grain throughout` / `Memphis design color palette` / `isometric 3D illustration` —— 把"塑料感"压下去。
 
 ## 图例
 
 | #  | 文件 | 场景 | 预设 | 质量 | 关联模板 |
 |----|------|------|------|------|----------|
-| 01 | `01-ppt-cover-business-navy.png` | PPT 商务深蓝（cinematic） | `ppt_cover_169` | hd | [`examples/ppt_cover.md` §1](../examples/ppt_cover.md) |
+| 01 | `01-skill-intro-poster.png` | **skill 宣传海报**（机器人 mascot + 孟菲斯色） | `ppt_cover_169` | hd | — |
 | 02 | `02-ppt-cover-tech-cyan.png` | PPT 科技蓝绿（futuristic） | `ppt_cover_169` | hd | [`examples/ppt_cover.md` §2](../examples/ppt_cover.md) |
 | 03 | `03-ppt-cover-3d-glass.png` | PPT 3D 渲染光感（Caravaggio） | `ppt_cover_169` | hd | [`examples/ppt_cover.md` §7](../examples/ppt_cover.md) |
 | 04 | `04-ppt-slide-section-divider.png` | PPT 章节分隔（brutalist） | `ppt_slide_169` | standard | [`examples/ppt_slide.md` §1](../examples/ppt_slide.md) |
@@ -25,18 +35,18 @@
 ## 怎么用这些样图
 
 **1. 直接看效果**
-打开 `01-ppt-cover-business-navy.png` 这类文件，对比 prompt 文字和实际出图，理解"五要素 + 艺术参考"组合能产生什么效果。
+打开 `02-ppt-cover-tech-cyan.png` 这类文件，对比 prompt 文字和实际出图，理解"五要素 + 艺术参考"组合能产生什么效果。
 
 **2. 复制 prompt 微调**
-打开 `examples/ppt_cover.md`，找到对应章节的代码块，把 `Epic cinematic corporate keynote cover...` 替换成你的描述，主体词改一下就行。
+打开 `examples/ppt_cover.md`，找到对应章节的代码块，把 `Futuristic AI keynote cover...` 替换成你的描述，主体词改一下就行。
 
 **3. 用作"风格锚点"**
 把样图作为参考图用 edit 派生新版本：
 
 ```bash
 ./bin/gpt-image edit \
-  --image samples/01-ppt-cover-business-navy.png \
-  --prompt "Same cinematic dark blue mood and volumetric lighting, but the subject is a financial chart instead of bokeh particles" \
+  --image samples/02-ppt-cover-tech-cyan.png \
+  --prompt "Same futuristic teal palette and node network style, but the subject is a glowing data dashboard instead of neural network" \
   --preset ppt_cover_169 \
   --quality hd
 ```
